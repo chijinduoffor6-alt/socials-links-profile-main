@@ -1,0 +1,81 @@
+body {
+    background-color: #000000;
+    /* align-items: center;
+    */
+    font-family: Arial;
+    min-height: 100vh
+ 
+    
+}
+.pic {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+
+img {
+    /* display: block;
+    margin-top: 500px; */
+    float: none;
+}
+main {
+    background-color: black;
+    text-align: center;
+}
+h1 {
+    color: hwb(0 98% 0%);
+    padding-top: 50px;
+    text-align: center;
+}
+h6{
+    color: yellow;
+}
+p {
+   color: white; 
+   text-align: center;
+}
+a {
+    display: block;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    color: aqua  ;
+    background-color: rgb(56, 51, 48) ;
+}
+
+
+h6 {
+    text-align: center;
+}
+
+   a {
+   font-weight: bold;
+   text-decoration: none;
+   
+}
+
+ a:hover {
+    color: darkgoldenrod;
+    background-color: yellow;
+ }
+ /* .att {
+    text-align: left;
+    /* margin-top: 20px; */
+    /* text-align: left;
+    padding-top: 50px;
+    
+ } */.attribution {
+  font-size: 0.75rem;
+  background-color: bisque;
+  text-align: center;
+  padding: 1rem;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+  
+  
+ 
